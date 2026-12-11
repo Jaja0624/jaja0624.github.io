@@ -88,3 +88,4 @@ footer.lit p span { background-size: 100% 100%; }
 footer.lit .links a { background: var(--accent); border-color: var(--accent); color: var(--paper); }
 footer .links a:hover { translate: 0 -3px; }
 @media (prefers-reduced-motion: reduce) { footer p span, footer .links a { transition: none; } footer .links a:hover { translate: none; } }
+.editable p + p { margin-top: .7em; }

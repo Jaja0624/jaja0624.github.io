@@ -16,6 +16,9 @@ function initialText() {
       marked,
       $createTextNode(', from React and TypeScript interfaces to Go backends, databases and the pipelines that ship them, with AI helping me move faster.'),
     ),
+    $createParagraphNode().append(
+      $createTextNode('In my free time I like to play games like Deadlock and Rocket League, listen to audiobooks and cook.'),
+    ),
   )
 }
 
