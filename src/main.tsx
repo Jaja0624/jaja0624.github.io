@@ -7,7 +7,6 @@ import '@fontsource-variable/bricolage-grotesque'
 import '@fontsource-variable/instrument-sans'
 import './styles.css'
 import { IntroEditor } from './IntroEditor'
-import { Backdrop } from './Backdrop'
 import { jobs, links, projects, skills } from './content'
 
 const images = import.meta.glob<string>('../public/images/*.webp', { eager: true, query: '?url', import: 'default' })
@@ -47,7 +46,6 @@ function Footer() {
 function App() {
   return (
     <MotionConfig reducedMotion="user">
-      <Backdrop />
       <ScrollProgress />
       <header>
         <div className="identity">
