@@ -8,13 +8,13 @@ import { LexicalErrorBoundary } from '@lexical/react/LexicalErrorBoundary'
 import { $createParagraphNode, $createTextNode, $getRoot, FORMAT_TEXT_COMMAND, type TextFormatType } from 'lexical'
 
 function initialText() {
-  const marked = $createTextNode('interfaces people can rely on')
+  const marked = $createTextNode('products end to end')
   marked.toggleFormat('highlight')
   $getRoot().append(
     $createParagraphNode().append(
-      $createTextNode('Welcome to my page 😊 I’m a full stack developer in Vancouver who leans frontend. I build '),
+      $createTextNode('Welcome to my page 😊 I’m a full stack developer in Vancouver. I build '),
       marked,
-      $createTextNode(', mostly in React and TypeScript.'),
+      $createTextNode(', from React and TypeScript interfaces to Go backends, databases and the pipelines that ship them, with AI helping me move faster.'),
     ),
   )
 }
