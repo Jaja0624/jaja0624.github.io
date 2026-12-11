@@ -4,7 +4,7 @@ export type Job = { company: string; role: string; period: string; location: str
 export const jobs: Job[] = [
   {
     company: 'BitKernel', role: 'Intermediate Frontend Developer', period: 'Jul 2026 – Present', location: 'Vancouver, BC',
-    story: 'Streaming companies are not common in Vancouver so it was a rare opportunity to get to work here. The technology is complex and there were many things to learn. This is where I began to truly leverage AI to research, learn, plan, build, test and deliver.',
+    story: 'Streaming companies are not common in Vancouver so it was a rare opportunity to get to work here. The technology is complex and there were many things to learn. This is where I began to truly leverage AI to research, learn, plan, build, test and deliver. 🚀',
     points: [
       'I started and prototyped our migration from Vue to React across an 11-app micro frontend. Something like this would have taken months, but in weeks (with AI of course) I was able to create a repeatable method via an AI playbook that was used to migrate the remaining apps. The great part was not only did we migrate to React (because React is better than Vue), the migration ended up improving UX, performance and code quality along the way.',
       'As the first developer in our Vancouver office to work on the micro frontend, I realized many people including myself did not understand how micro-frontends worked and so after learning about our micro-frontend myself I gave a presentation on how it works to help the team here learn (just for fun).',
