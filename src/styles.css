@@ -51,13 +51,7 @@ footer { display: flex; flex-direction: column; align-items: center; gap: 1.25re
 .shot img { transition: scale .35s ease; }
 .shot:hover img { scale: 1.05; }
 @media (prefers-reduced-motion: reduce) { .shot img { transition: none; } .shot:hover img { scale: 1; } }
-.backdrop { position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
-.blob { position: absolute; width: 34rem; height: 34rem; border-radius: 50%; opacity: .38; }
-.blob.one { background: radial-gradient(closest-side, #6f8cff, transparent); top: -10rem; left: -8rem; }
-.blob.two { background: radial-gradient(closest-side, #b779ff, transparent); top: 5rem; right: -12rem; }
-.blob.three { background: radial-gradient(closest-side, #3fd0c9, transparent); bottom: -12rem; left: 25%; }
-.dots { position: absolute; inset: 0; background-image: radial-gradient(var(--accent) 1.5px, transparent 2px); background-size: 22px 22px; }
-.ring { position: fixed; top: -14px; left: -14px; width: 28px; height: 28px; border: 2px solid var(--accent); border-radius: 50%; pointer-events: none; z-index: 11; }
+.backdrop { position: fixed; inset: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; }
 .editable mark { color: inherit; background: none; }
 .editable mark .hl, .editable mark.hl { background: var(--mark); color: inherit; }
 .gallery { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(10.5rem, 1fr); gap: .75rem; overflow-x: auto; scroll-snap-type: x mandatory; padding: .75rem; margin-bottom: 1rem; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; }
