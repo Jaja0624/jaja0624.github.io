@@ -92,12 +92,9 @@ export const links = [
 
 export const skills = [
   { group: 'Languages', items: 'TypeScript, JavaScript, Go, Python, Java, SQL, Bash, Rego' },
-  { group: 'Frontend and mobile', items: 'React, Next.js, Vue, React Native, Android, Micro-Frontends, Lexical, React Query, Zod, Tailwind CSS, Material UI, Chakra UI, HTML5, CSS, Vite, pnpm, ESLint, Storybook, Figma, Chrome extensions' },
-  { group: 'Backend and APIs', items: 'Node.js, Express, Spring Boot, REST, GraphQL, Socket.IO, Cloud Functions, Twilio, Spotify Web Playback SDK' },
-  { group: 'Databases', items: 'PostgreSQL, MySQL, MongoDB, Firebase' },
+  { group: 'Frontend', items: 'React, Next.js, Vue, React Native, Android, Micro-Frontends, Lexical, React Query, Zod, Tailwind CSS, Material UI, Chakra UI, HTML5, CSS, Vite, pnpm, ESLint, Storybook, Figma, Chrome extensions' },
+  { group: 'Backend and data', items: 'Node.js, Express, Spring Boot, REST, GraphQL, Socket.IO, Cloud Functions, Twilio, Spotify Web Playback SDK, PostgreSQL, MySQL, MongoDB, Firebase' },
+  { group: 'Cloud and DevOps', items: 'AWS (Lambda, S3), Docker, Kubernetes, Helm, Argo, Jenkins, CI/CD, Open Policy Agent, Git, Linux, Splunk, New Relic, Prometheus, Grafana' },
   { group: 'Testing', items: 'Playwright, Cypress, Jest, React Testing Library, Selenium, JUnit' },
-  { group: 'Cloud and DevOps', items: 'AWS (Lambda, S3), Docker, Kubernetes, Helm, Argo, Jenkins, CI/CD, Open Policy Agent, Git, Linux' },
-  { group: 'Monitoring', items: 'Splunk, New Relic, Prometheus, Grafana' },
-  { group: 'AI', items: 'Claude Code, Claude, Gemini API' },
-  { group: 'Data and ML', items: 'pandas, NumPy, scikit-learn, Keras, NLTK, Matplotlib' },
+  { group: 'AI and ML', items: 'Claude Code, Claude, Gemini API, pandas, NumPy, scikit-learn, Keras, NLTK, Matplotlib' },
 ]
