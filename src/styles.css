@@ -93,3 +93,6 @@ footer.lit .links a { background: var(--accent); border-color: var(--accent); co
 footer .links a:hover { translate: 0 -3px; }
 @media (prefers-reduced-motion: reduce) { footer p span, footer .links a { transition: none; } footer .links a:hover { translate: none; } }
 .editable p + p { margin-top: .7em; }
+.intro { position: relative; }
+.lane { position: absolute; top: -128px; left: 0; height: 130px; overflow: clip; pointer-events: none; z-index: 6; }
+.car { position: absolute; left: 0; bottom: 0; width: 76px; height: auto; overflow: visible; }

@@ -12,6 +12,7 @@ import {
   CAN_REDO_COMMAND, CAN_UNDO_COMMAND, COMMAND_PRIORITY_LOW, FORMAT_ELEMENT_COMMAND, FORMAT_TEXT_COMMAND,
   REDO_COMMAND, UNDO_COMMAND, type TextFormatType,
 } from 'lexical'
+import { FlyingCar } from './FlyingCar'
 
 function initialText() {
   const marked = $createTextNode('products end to end')
@@ -134,24 +135,27 @@ function History() {
 export function IntroEditor() {
   const [version, setVersion] = useState(0)
   return (
-    <LexicalComposer
-      key={version}
-      initialConfig={{
-        namespace: 'intro',
-        editorState: initialText,
-        theme: { text: { bold: 'b', italic: 'i', highlight: 'hl' } },
-        onError: (error: Error) => console.error(error),
-      }}
-    >
-      <div className="editor">
-        <RichTextPlugin
-          contentEditable={<ContentEditable className="editable" aria-label="Introduction, editable" spellCheck={false} />}
-          ErrorBoundary={LexicalErrorBoundary}
-        />
-        <History />
-        <Toolbar onReset={() => setVersion((v) => v + 1)} />
-      </div>
-      <p className="hint">This is a live editor built on Lexical. Select some text and try it.</p>
-    </LexicalComposer>
+    <div className="intro">
+      <FlyingCar />
+      <LexicalComposer
+        key={version}
+        initialConfig={{
+          namespace: 'intro',
+          editorState: initialText,
+          theme: { text: { bold: 'b', italic: 'i', highlight: 'hl' } },
+          onError: (error: Error) => console.error(error),
+        }}
+      >
+        <div className="editor">
+          <RichTextPlugin
+            contentEditable={<ContentEditable className="editable" aria-label="Introduction, editable" spellCheck={false} />}
+            ErrorBoundary={LexicalErrorBoundary}
+          />
+          <History />
+          <Toolbar onReset={() => setVersion((v) => v + 1)} />
+        </div>
+        <p className="hint">This is a live editor built on Lexical. Select some text and try it.</p>
+      </LexicalComposer>
+    </div>
   )
 }
