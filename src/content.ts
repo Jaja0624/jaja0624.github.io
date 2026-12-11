@@ -7,6 +7,7 @@ export const jobs: Job[] = [
     story: 'I came here to get back to frontend work, which is where I do my best. Streaming appealed to me because performance, user experience and reliability matter so much, and I like building platforms that have to hold up across many users and devices.',
     points: [
       'I started and prototyped our move from Vue to React across an 11-app micro frontend, improving UX, performance and code quality, then turned it into an AI playbook for the remaining apps.',
+      'As the first developer in our Vancouver office to work on the micro frontend, I gave a presentation on how it works to help the team here learn it.',
       'I built an AI workflow of 10 skills and 5 review-agent gates that takes a Jira ticket from planning to a merged PR, so automated PRs can go out nightly.',
       'With 200+ repositories to find your way around, I built the company’s first knowledge and code dependency graph, which helps new people and our AI tools alike.',
       'I also made a tool that spins up the frontend and backend locally, and worked across teams to get automated iOS and web app configuration and deployment finished.',
