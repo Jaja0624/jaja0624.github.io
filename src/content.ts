@@ -4,25 +4,25 @@ export type Job = { company: string; role: string; period: string; location: str
 export const jobs: Job[] = [
   {
     company: 'BitKernel', role: 'Intermediate Frontend Developer', period: 'Jul 2026 – Present', location: 'Vancouver, BC',
-    story: 'Streaming companies are not common in Vancouver so it was a rare opportunity to get to work here. The technology is complex and there were many things to learn. This is where I started to begin to truly leverage AI to research, learn, plan, build, test and deliver.',
+    story: 'Streaming companies are not common in Vancouver so it was a rare opportunity to get to work here. The technology is complex and there were many things to learn. This is where I began to truly leverage AI to research, learn, plan, build, test and deliver.',
     points: [
-      'I started and prototyped our migration from Vue to React across an 11-app micro frontend. Something like this would have taken months but in weeks (with AI of course) I was able to create an repeatable method via an AI-playbook that was used to migrate the remaining apps. The great part was not only did we migrate to React (because React is better than Vue), the migration ended up improving UX, performance and code quality along the way.',
+      'I started and prototyped our migration from Vue to React across an 11-app micro frontend. Something like this would have taken months, but in weeks (with AI of course) I was able to create a repeatable method via an AI playbook that was used to migrate the remaining apps. The great part was not only did we migrate to React (because React is better than Vue), the migration ended up improving UX, performance and code quality along the way.',
       'As the first developer in our Vancouver office to work on the micro frontend, I realized many people including myself did not understand how micro-frontends worked and so after learning about our micro-frontend myself I gave a presentation on how it works to help the team here learn (just for fun).',
-      'Because our team worked in intense timelines (200 tickets in 1-3 months), I ended up building an automated AI workflow of 10 skills and 5 review-agent gates that takes a Jira ticket from planning to a merged PR. I would categorize simple tickets to run nightly and complex tickets to be done during working hours with my supervision. Of course, I would verify everything myself but overtime I ended up quadroupling my ticket velocity.',
+      'Because our team worked on intense timelines (200 tickets in 1-3 months), I ended up building an automated AI workflow of 10 skills and 5 review-agent gates that takes a Jira ticket from planning to a merged PR. I would categorize simple tickets to run nightly and complex tickets to be done during working hours with my supervision. Of course, I would verify everything myself but over time I ended up quadrupling my ticket velocity.',
       'When I first joined the company there was no onboarding documentation and with 200+ repositories to find your way around I decided to build a knowledge and code dependency graph to understand how everything connected. This graph would tell me the relevant codebases for my role, who to talk to if I had questions, which repositories were actively worked on or dead and more. This would later be provided for future onboarding of technical team members.',
-      'Occasionally mentor junior developers'
+      'I occasionally mentor junior developers.'
     ],
     stack: 'Vue, React, TypeScript, Tailwind CSS, Micro-Frontends, Claude Code',
   },
   {
     company: 'Imagine Everything', role: 'Full Stack Developer', period: 'Aug 2023 – Jun 2026', location: 'Vancouver, BC',
-    story: 'As a full stack developer at Imagine Everything I worked on a little bit everything but almost all the frontend. I helped the company modernize their frontend apps by leveraging my experience at Ensemble Systems and guided the company towards javascript -> typescript, client caching, styled + generic components, linting, tests, and how to write good frontend code. When our tech lead moved on to another position within the company, I took on part of that job: harder backend work such as refactoring our custom file system, managing the backlog, and working through problems with product, design and clients.',
+    story: 'As a full stack developer at Imagine Everything I worked on a little bit of everything but almost all the frontend. I helped the company modernize their frontend apps by leveraging my experience at Ensemble Systems and guided the company towards TypeScript (from JavaScript), client caching, styled + generic components, linting, tests, and how to write good frontend code. When our tech lead moved on to another position within the company, I took on part of that job: harder backend work such as refactoring our custom file system, managing the backlog, and working through problems with product, design and clients.',
     points: [
       'I led code review and architecture across several apps, moved us to Vite and pnpm for much faster builds, and added query caching, linting, end-to-end tests, theming and dark mode.',
-      'I moved 99% of the frontend from JavaScript to TypeScript by hand. The fussy part were API types: if the frontend says a value is never null and the backend sends null, a whole feature can break. Unfortunately sometimes we had to use "any".',
+      'I moved 99% of the frontend from JavaScript to TypeScript by hand. The fussy part was API types: if the frontend says a value is never null and the backend sends null, a whole feature can break. Unfortunately sometimes we had to use "any".',
       'I led the building of our custom rich text editor (we had a plug and play one before), used to write and edit 50k+ web pages. This is a full stack and complex feature especially because of migration and conversion from old data to new. One challenge was adoption for the new editor as school staff were not fond of change.',
       'I owned the migrator that copies schools’ pages over from their old provider, refactored it and taught two other developers to use it.',
-      'Our images and document library search were against the filenames only which was not sufficient. I improved it by automatically labeling and indexing both with the Gemini API, making them much more searchable',
+      'Our images and document library search were against the filenames only which was not sufficient. I improved it by automatically labeling and indexing both with the Gemini API, making them much more searchable.',
     ],
     stack: 'TypeScript, React, Go, PostgreSQL, Lexical, React Query, Zod, Material UI, Vite, ESLint, Playwright, Gemini API, Claude',
   },
@@ -33,7 +33,7 @@ export const jobs: Job[] = [
       'We shipped it in 7 months: a real-time site with millions of monthly users, where ads meant every missed interaction cost money.',
       'I owned the homepage, live leaderboards, player profiles and more, and touched nearly every page, from golf shot trails on course maps to a custom calendar.',
       'I championed end-to-end tests to cut regression and manual QA time, and did a lot of code review to catch things other people missed.',
-      'I learned to write human-readable code because of the techlead',
+      'I learned to write human-readable code because of the tech lead.',
       'I dug out an old MacBook running Safari 13, found the site crashed on it, traced it to replaceAll and added a polyfill.',
       'Chrome on Android wouldn’t play our m3u8 audio, so we used an HLS player for those streams and the native player for ordinary files.',
     ],
@@ -45,8 +45,8 @@ export const jobs: Job[] = [
     points: [
       'I supported the AWS and Jenkins pipelines used across 50+ projects, debugging builds and answering engineers’ questions.',
       'Monitoring and logging were weak spots, so I asked to take them on, adding logging, metrics, dashboards and alerts to our Kubernetes and Argo pipelines.',
-      'Built a web portal to improve AWS observability for the organization by visualizing unused resources. I used a AWS Lambda + Python script ran every 15 minutes to gather the data, save it to S3 and visualize it in a React app.',
-      'I self taught Open Policy Agent’s Rego language to write and test permission policies for our Kubernetes clusters. The technology was new at the time and there documentation was very sparse. It was a lot of trial and error.',
+      'Built a web portal to improve AWS observability for the organization by visualizing unused resources. I used an AWS Lambda + Python script that ran every 15 minutes to gather the data, save it to S3 and visualize it in a React app.',
+      'I taught myself Open Policy Agent’s Rego language to write and test permission policies for our Kubernetes clusters. The technology was new at the time and the documentation was very sparse. It was a lot of trial and error.',
     ],
     stack: 'Python, Bash, TypeScript, React, AWS, Jenkins, Kubernetes, Helm, Argo, Splunk, New Relic, Prometheus, Grafana',
   },
