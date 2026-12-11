@@ -41,7 +41,7 @@ export const jobs: Job[] = [
   },
   {
     company: 'Realtor.com', role: 'Software Engineer Intern (DevOps)', period: 'Jan 2021 – Aug 2021', location: 'Vancouver, BC',
-    story: 'My first real codebase: several repositories, sparse documentation and plenty of sessions with teammates to piece it together. I enjoyed it, and found I like helping other engineers get unstuck.',
+    story: 'My first experience with DevOps, Kubernetes, Jenkins. It was challenging because there were many tools and libraries being used in our pipelines. In addition we were building a new pipeline using Kubernetes. I spent a lot of time debugging, trial and error and writing kubectl to figure out what was going on because there was no documentation. I enjoyed it, and found I like helping other engineers get unstuck.',
     points: [
       'I supported the AWS and Jenkins pipelines used across 50+ projects, debugging builds and answering engineers’ questions. I got to appreciate this role because being able to help fellow developers and unblock their work is always satisfying for both parties.',
       'Did a lot of work surrounding monitoring and logging including configuring Prometheus operator, configuring and automating Grafana dashboards using Helm charts and dashboarding pipeline errors and usage info in Splunk. Failed pipelines cost money because it blocks developers and so with greater tracking we were able to identify some performance issues and intermittent bugs.',
