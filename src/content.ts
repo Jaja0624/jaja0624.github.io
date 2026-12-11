@@ -64,7 +64,7 @@ export const jobs: Job[] = [
 type Project = { name: string; year: string; text: string; stack: string; image?: string; gallery?: string[]; link?: string }
 
 export const projects: Project[] = [
-  { name: 'Lia', year: '2020', gallery: ['lia', 'lia-group', 'lia-share', 'lia-contact', 'lia-schedule'], link: 'https://play.google.com/store/apps/details?id=com.j.lia',
+  { name: 'Lia', year: '2020', gallery: ['lia', 'lia-group', 'lia-share', 'lia-contact', 'lia-schedule'],
     text: 'A scheduled check-in app with deep-link invites, push notifications and photo sharing. I built it for my own and my family’s use, then released it on the Play Store, where it got about 200 downloads.', stack: 'React Native, Firebase, Cloud Functions' },
   { name: 'Spotify group sessions', year: '2020', image: 'flamingo', link: 'https://github.com/Jaja0624/470spotify',
     text: 'A team course project for listening to Spotify together. As lead developer, I built its core feature, live sessions: each one copies a chosen playlist into a new collaborative playlist, and Socket.IO rooms relay play, pause, skip and seek to every listener’s own Spotify player, with join, leave and disconnect handling.', stack: 'React, TypeScript, Express, Socket.IO, PostgreSQL, Spotify Web Playback SDK' },
