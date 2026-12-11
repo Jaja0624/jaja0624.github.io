@@ -1,5 +1,6 @@
+import { useRef } from 'react'
 import { createRoot } from 'react-dom/client'
-import { MotionConfig, motion } from 'motion/react'
+import { MotionConfig, motion, useInView } from 'motion/react'
 import { FaFileLines, FaGithub, FaLinkedin } from 'react-icons/fa6'
 import { AnimatedName, Reveal, ScrollProgress, Tilt } from './motion'
 import '@fontsource-variable/bricolage-grotesque'
@@ -28,6 +29,18 @@ function Links() {
         )
       })}
     </ul>
+  )
+}
+
+function Footer() {
+  const ref = useRef<HTMLElement>(null)
+  // Lights up once the visitor has scrolled to the end of the page
+  const lit = useInView(ref, { amount: 0.9 })
+  return (
+    <footer ref={ref} className={lit ? 'lit' : undefined}>
+      <p><span>Get in touch</span></p>
+      <Links />
+    </footer>
   )
 }
 
@@ -105,13 +118,17 @@ function App() {
 
         <section className="skills">
           <h2>Skills</h2>
-          <p>{skills}</p>
+          <dl>
+            {skills.map((s) => (
+              <div key={s.group}>
+                <dt>{s.group}</dt>
+                <dd>{s.items}</dd>
+              </div>
+            ))}
+          </dl>
         </section>
       </main>
-      <footer>
-        <p>Get in touch</p>
-        <Links />
-      </footer>
+      <Footer />
     </MotionConfig>
   )
 }

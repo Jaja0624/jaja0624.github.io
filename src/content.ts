@@ -69,7 +69,7 @@ export const projects: Project[] = [
   { name: 'Spotify group sessions', year: '2020', image: 'flamingo', link: 'https://github.com/Jaja0624/470spotify',
     text: 'A team course project for listening to Spotify together. As lead developer, I built its core feature, live sessions: each one copies a chosen playlist into a new collaborative playlist, and Socket.IO rooms relay play, pause, skip and seek to every listener’s own Spotify player, with join, leave and disconnect handling.', stack: 'React, TypeScript, Express, Socket.IO, PostgreSQL, Spotify Web Playback SDK' },
   { name: 'Cradle', year: '2019', image: 'cradle',
-    text: 'Patient management on web and Android for a non-profit. Offline Android clients could still reach the web app over SMS.', stack: 'Java, Spring Boot, MySQL, Vue, Twilio' },
+    text: 'Patient management on web and Android for a non-profit. I implemented the core functionality: offline SMS communication between Android clients using Twilio.', stack: 'Java, Spring Boot, MySQL, Vue, Twilio' },
   { name: 'Tesla price movement', year: '2020', image: 'tesla',
     text: 'An LSTM experiment using Twitter sentiment to forecast stock movement. It overfit, likely from too little data.', stack: 'Python, Keras, NLTK, pandas' },
   { name: 'RFD Tracker', year: '2017', image: 'rfd',
@@ -90,5 +90,9 @@ export const links = [
   { label: 'Resume', href: '/Jackson-Situ-Resume.pdf' },
 ]
 
-export const skills =
-  'I’m comfortable across the whole stack, and happiest designing frontends in TypeScript and React for multi-tenant products, with AI tools as part of how I work and Go on the backend. I’ve also worked with React Native, Python, Node.js, REST and GraphQL APIs, HTML5, CSS, SQL (MySQL, PostgreSQL), NoSQL (Firebase, MongoDB), AWS, Docker, Kubernetes, Git, Linux and CI/CD.'
+export const skills = [
+  { group: 'Frontend', items: 'TypeScript, React, React Native, HTML5, CSS' },
+  { group: 'Backend', items: 'Go, Node.js, Python, REST and GraphQL APIs' },
+  { group: 'Databases', items: 'PostgreSQL, MySQL, MongoDB, Firebase' },
+  { group: 'Cloud and tools', items: 'AI tools, AWS, Docker, Kubernetes, CI/CD, Git, Linux' },
+]
