@@ -77,7 +77,6 @@ header h1 { font-size: clamp(2.4rem, 7.5vw, 5.5rem); }
 .links a:hover { color: var(--accent); background: var(--surface); }
 .job .stack { margin-top: .9rem; max-width: 38rem; }
 @media (max-width: 700px) { .links { gap: .15rem; } .links a { gap: .35rem; padding-inline: .4rem; font-size: .95rem; } .links svg { font-size: 1.2rem; } }
-.pattern { max-width: 40rem; margin-bottom: 1.5rem; }
 .job .story { max-width: 38rem; margin-bottom: 1rem; font-size: 1.08rem; }
 .education { display: flex; align-items: center; gap: 1.25rem; border-top: 1px solid var(--line); padding-top: 1.5rem; }
 .education img { width: 7.5rem; height: auto; flex: none; border-radius: 6px; box-shadow: 0 10px 24px -12px rgb(170 17 34 / .6); }

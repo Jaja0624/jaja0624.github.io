@@ -7,7 +7,7 @@ import '@fontsource-variable/instrument-sans'
 import './styles.css'
 import { IntroEditor } from './IntroEditor'
 import { Backdrop } from './Backdrop'
-import { jobs, links, pattern, projects, skills } from './content'
+import { jobs, links, projects, skills } from './content'
 
 const images = import.meta.glob<string>('../public/images/*.webp', { eager: true, query: '?url', import: 'default' })
 
@@ -48,7 +48,6 @@ function App() {
 
         <section>
           <h2>Experience</h2>
-          <p className="pattern">{pattern}</p>
           {jobs.map((job) => (
             <Reveal key={job.company}><article className="job">
               <div>

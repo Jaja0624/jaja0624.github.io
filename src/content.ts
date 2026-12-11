@@ -61,8 +61,6 @@ export const jobs: Job[] = [
   },
 ]
 
-export const pattern = 'A habit you’ll see below: I look for gaps nobody is covering and take them on. On class projects that meant picking up the parts nobody wanted, which usually ended with me leading.'
-
 type Project = { name: string; year: string; text: string; stack: string; image?: string; gallery?: string[]; link?: string }
 
 export const projects: Project[] = [
