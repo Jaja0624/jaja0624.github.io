@@ -66,7 +66,7 @@ footer { display: flex; flex-direction: column; align-items: center; gap: 1.25re
 @media (max-width: 700px) { .projects { grid-template-columns: minmax(0, 1fr); } }
 .role { font-weight: 600; margin-top: .35rem; line-height: 1.35; }
 .skills h2 { margin-bottom: 1rem; }
-.skills dl > div { display: grid; grid-template-columns: 17rem 1fr; gap: 2rem; padding-block: .7rem; border-top: 1px solid var(--line); }
+.skills dl > div { display: grid; grid-template-columns: 17rem 1fr; gap: 2rem; padding-block: .55rem; border-top: 1px solid var(--line); }
 .skills dt { font-weight: 600; }
 @media (max-width: 700px) { .skills dl > div { grid-template-columns: 1fr; gap: .1rem; } }
 .identity { display: flex; align-items: center; gap: 1.5rem; }
