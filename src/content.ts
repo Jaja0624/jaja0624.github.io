@@ -43,8 +43,8 @@ export const jobs: Job[] = [
     company: 'Realtor.com', role: 'Software Engineer Intern (DevOps)', period: 'Jan 2021 – Aug 2021', location: 'Vancouver, BC',
     story: 'My first real codebase: several repositories, sparse documentation and plenty of sessions with teammates to piece it together. I enjoyed it, and found I like helping other engineers get unstuck.',
     points: [
-      'I supported the AWS and Jenkins pipelines used across 50+ projects, debugging builds and answering engineers’ questions.',
-      'Monitoring and logging were weak spots, so I asked to take them on, adding logging, metrics, dashboards and alerts to our Kubernetes and Argo pipelines.',
+      'I supported the AWS and Jenkins pipelines used across 50+ projects, debugging builds and answering engineers’ questions. I got to appreciate this role because being able to help fellow developers and unblock their work is always satisfying for both parties.',
+      'Did a lot of work surrounding monitoring and logging including configuring Prometheus operator, configuring and automating Grafana dashboards using Helm charts and dashboarding pipeline errors and usage info in Splunk. Failed pipelines cost money because it blocks developers and so with greater tracking we were able to identify some performance issues and intermittent bugs.',
       'Built a web portal to improve AWS observability for the organization by visualizing unused resources. I used an AWS Lambda + Python script that ran every 15 minutes to gather the data, save it to S3 and visualize it in a React app.',
       'I taught myself Open Policy Agent’s Rego language to write and test permission policies for our Kubernetes clusters. The technology was new at the time and the documentation was very sparse. It was a lot of trial and error.',
     ],
