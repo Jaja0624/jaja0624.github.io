@@ -45,18 +45,17 @@ export const jobs: Job[] = [
     points: [
       'I supported the AWS and Jenkins pipelines used across 50+ projects, debugging builds and answering engineers’ questions.',
       'Monitoring and logging were weak spots, so I asked to take them on, adding logging, metrics, dashboards and alerts to our Kubernetes and Argo pipelines.',
-      'I cut AWS costs with a portal for finding unused resources and by multi-threading Python Lambdas (60% average savings).',
-      'I learned Open Policy Agent’s Rego language to write and test rules for who can do what in our Kubernetes cluster.',
+      'Built a web portal to improve AWS observability for the organization by visualizing unused resources. I used a AWS Lambda + Python script ran every 15 minutes to gather the data, save it to S3 and visualize it in a React app.',
+      'I self taught Open Policy Agent’s Rego language to write and test permission policies for our Kubernetes clusters. The technology was new at the time and there documentation was very sparse. It was a lot of trial and error.',
     ],
     stack: 'Python, Bash, TypeScript, React, AWS, Jenkins, Kubernetes, Helm, Argo, Splunk, New Relic, Prometheus, Grafana',
   },
   {
     company: 'PerfectMind', role: 'QA Intern', period: 'Jan 2020 – Aug 2020', location: 'Vancouver, BC',
-    story: 'Hundreds of test cases and bug reports taught me how software breaks. I still watch for the kinds of concurrency and consistency problems I saw there.',
+    story: 'As my first technical role I learned a lot about the software development life cycle, how critical QA is to business and how much of a challenge building good quality software could be.',
     points: [
       'I automated 80+ end-to-end UI tests, taking regression testing from 3 weeks to 1.',
-      'Our automation platform was slow to search, so I built a scraper and a Chrome extension that let QAs and managers filter test cases and read their steps.',
-      'I also designed and built payment-validation tooling from scratch.',
+      'Our automation platform was slow to search, so I built a scraper and a Chrome extension that let QAs and managers filter test cases, read their steps and status.',
     ],
     stack: 'Java, Selenium, Python, JavaScript, Vue.js, Chrome extensions, AWS Lambda, SQL',
   },
