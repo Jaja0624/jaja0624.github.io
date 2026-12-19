@@ -61,9 +61,17 @@ export const jobs: Job[] = [
   },
 ]
 
-type Project = { name: string; year: string; text: string; stack: string; image?: string; gallery?: string[]; link?: string }
+type Project = { name: string; year: string; text: string; points?: string[]; stack: string; image?: string; gallery?: string[]; link?: string }
 
 export const projects: Project[] = [
+  { name: 'Grocery Prices', year: '2026', gallery: ['grocery', 'grocery-scan', 'grocery-item', 'grocery-chat'],
+    text: 'Currently working on an Android + iOS (Kotlin Multiplatform) mobile application that helps users track grocery prices.',
+    points: [
+      'Reads item and price tags with a fine-tuned, local PaddleOCR model, removing the dependency on a server and guaranteeing privacy',
+      'Built training, validation and test sets from real-world photos I took, using Claude to generate extra samples',
+      'A rule-driven chat allows users to ask questions about grocery prices, such as "Is $4.99/lb a good price for broccoli?", and input new prices, such as "broccoli $2.99/lb at Safeway"',
+    ],
+    stack: 'Kotlin Multiplatform, Compose Multiplatform, SQLDelight, PaddleOCR, ML Kit, llama.cpp' },
   { name: 'Lia', year: '2020', gallery: ['lia', 'lia-group', 'lia-share', 'lia-contact', 'lia-schedule'],
     text: 'A scheduled check-in app with deep-link invites, push notifications and photo sharing. I built it for my own and my family’s use, then released it on the Play Store, where it got about 200 downloads.', stack: 'React Native, Firebase, Cloud Functions' },
   { name: 'Spotify group sessions', year: '2020', image: 'flamingo', link: 'https://github.com/Jaja0624/470spotify',

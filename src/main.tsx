@@ -108,6 +108,7 @@ function App() {
                 {p.image && <Tilt><img src={images[`../public/images/${p.image}.webp`]} alt={`Screenshot of ${p.name}`} /></Tilt>}
                 <h3>{p.link ? <a href={p.link} target="_blank" rel="noreferrer">{p.name}</a> : p.name} <span>{p.year}</span></h3>
                 <p>{p.text}</p>
+                {p.points && <ul>{p.points.map((pt) => <li key={pt}>{pt}</li>)}</ul>}
                 <p className="meta">{p.stack}</p>
               </article></Reveal>
             ))}
