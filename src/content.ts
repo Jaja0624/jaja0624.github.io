@@ -64,7 +64,7 @@ export const jobs: Job[] = [
 type Project = { name: string; year: string; text: string; points?: string[]; stack: string; image?: string; gallery?: string[]; link?: string }
 
 export const projects: Project[] = [
-  { name: 'Grocery Prices', year: '2026', gallery: ['grocery', 'grocery-scan', 'grocery-item', 'grocery-chat'],
+  { name: 'Grocery Prices', year: '2026', gallery: ['grocery', 'grocery-scan', 'grocery-items', 'grocery-item', 'grocery-chat'],
     text: 'Currently working on an Android + iOS (Kotlin Multiplatform) mobile application that helps users track grocery prices.',
     points: [
       'Reads item and price tags with a fine-tuned, local PaddleOCR model, removing the dependency on a server and guaranteeing privacy',
